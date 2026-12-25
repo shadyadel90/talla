@@ -8,7 +8,7 @@ export const shot = async (page, info, name) => {
   await page.screenshot({
     path: info.outputPath(name + '.jpg'),
     type: 'jpeg',
-    quality: 80,
+    quality: 95,
     animations: 'disabled',
   });
 };

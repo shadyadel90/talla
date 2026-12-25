@@ -1,0 +1,23 @@
+name: Pictures for the README
+on: { push: { branches: [readme/pictures] } }
+permissions: { contents: write }
+jobs:
+  shots:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci && npx playwright install --with-deps chromium
+      - continue-on-error: true
+        run: npm run test:browser -- --project=pages -g "Screens on a"
+      - run: mkdir -p shots && find test-results -name '*.jpg' -exec cp {} shots/ ';'
+      - continue-on-error: true
+        run: npm run test:browser -- --project=camera --no-deps --workers=1
+      - run: find test-results -name '*.jpg' -exec cp {} shots/ ';'
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f shots
+          git commit -qm "Pictures" && git push

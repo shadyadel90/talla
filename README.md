@@ -65,7 +65,7 @@
 <tr>
 <td align="center" width="33%"><img src="app/samples/hoodie-grey.webp" width="120" alt="A gray hoodie"><br>The hoodie</td>
 <td align="center" width="33%"><img src="app/samples/shirt-blue.webp" width="120" alt="A light blue shirt"><br>The blue shirt</td>
-<td align="center" width="33%"><img src="app/samples/tee-black.webp" width="112" alt="A black T-shirt"><br>The black T-shirt</td>
+<td align="center" width="33%"><img src="app/samples/tee-black.webp" width="112" alt="A black T-shirt"><br>The black tee</td>
 </tr>
 </table>
 

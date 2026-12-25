@@ -10,11 +10,11 @@
 
 *Real screens from the code in this repository. Every piece of clothing is drawn.*
 
-[Watch it in @SECS@ seconds](docs/showcase/tour.mp4), from a photo to an outfit. No sound.
+[Watch it in 24 seconds](docs/showcase/tour.mp4), from a photo to an outfit. No sound, and the camera's waits are cut short.
 
 ## The problem
 
-Wardrobe apps ask for good photos and then say nothing when a photo is bad. The cutout comes out wrong, the closet looks messy, and it is given up after ten pieces. Most of them also want an account, and pictures of your clothes and your room.
+A closet on a phone is only as good as its photos. A dark or cut-off photo gives a bad cutout, and you find out after the shirt is back on its hanger. The photos also show your room, which is nobody else's business.
 
 ## The idea
 
@@ -53,7 +53,7 @@ One thing to do at a time.
 ## Under the hood
 
 - There is no server. Pieces, photos, outfits and trips are kept in the browser's own database.
-- The background remover is a small neural network that runs on the device. It is about 15 MB, and is read once.
+- The background remover is a small neural network that runs on the device. It is about 15 MB, fetched the first time you add a piece.
 - The camera reads light, blur and outline four times a second, off the main thread, so the picture stays smooth.
 - Outfits come from rules about colour, occasion, season and wear. Each one says why it was picked.
 - Plain HTML, CSS and JavaScript. No framework, no build, and nothing to install to run it.
@@ -75,7 +75,7 @@ flowchart LR
 | What | Result |
 |---|---|
 | Rules and photo check | 17 of 17 pass |
-| Pages in a real browser, on a phone and a computer | @PAGES@ |
+| Pages in a real browser, on a phone and a computer | 15 of 15 pass |
 | The camera, with a drawn scene in place of the lens | 2 of 2 pass |
 | Photo check on 223 drawn scenes not used to tune it | 56 of 57 good photos accepted, 160 of 166 bad ones caught. [Each kind](docs/photo-check.md) |
 

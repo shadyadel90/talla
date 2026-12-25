@@ -10,7 +10,7 @@ Everything is kept in the browser's own database (IndexedDB), in [`app/js/store.
 
 ## 2. The background is removed on the device
 
-U-2-Net's small model runs through ONNX Runtime Web. It is about 15 MB, read once and then kept in the browser's cache.
+U-2-Net's small model runs through ONNX Runtime Web. It is about 15 MB, fetched the first time a piece is added, and then kept in the browser's cache.
 
 **It costs:** a wait the first time, and weaker cutouts than a big model gives. So every cutout can be fixed by hand, with a finger.
 

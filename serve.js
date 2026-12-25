@@ -31,7 +31,8 @@ createServer(async (request, response) => {
     response.writeHead(200, {
       'content-type': types[extname(file)] || 'application/octet-stream',
       'content-security-policy': policy,
-      'cache-control': 'no-cache',
+      // the background remover is large and never changes
+      'cache-control': path.startsWith('/lib/') ? 'max-age=31536000' : 'no-cache',
       'x-content-type-options': 'nosniff',
     });
     response.end(request.method === 'HEAD' ? undefined : body);

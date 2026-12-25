@@ -1,0 +1,24 @@
+{
+  "name": "talla",
+  "version": "1.0.0",
+  "description": "A calm wardrobe that keeps your clothes on your own device.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "test:browser": "playwright test",
+    "film": "playwright test --project=film",
+    "check": "prettier --check . && eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@playwright/test": "^1.49.0",
+    "eslint": "^9.0.0",
+    "globals": "^16.0.0",
+    "prettier": "^3.0.0"
+  }
+}

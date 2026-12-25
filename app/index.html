@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Talla</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f5f5" media="(prefers-color-scheme:light)" />
+    <meta name="theme-color" content="#1e2225" media="(prefers-color-scheme:dark)" />
+    <meta
+      name="description"
+      content="Your clothes on your own device. Photograph a piece, get an outfit for today, pack a bag."
+    />
+    <link rel="icon" href="icon.svg" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Icons: Phosphor Icons, MIT -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-coat-hanger" viewBox="0 0 256 256">
+        <path
+          d="M241.57,171.2,141.33,96l23.46-17.6A8,8,0,0,0,168,72a40,40,0,1,0-80,0,8,8,0,0,0,16,0,24,24,0,0,1,47.69-3.78L123.34,89.49l-.28.21L14.43,171.2A16,16,0,0,0,24,200H232a16,16,0,0,0,9.6-28.8ZM232,184H24l104-78,104,78Z"
+        />
+      </symbol>
+      <symbol id="i-cloud-slash" viewBox="0 0 256 256">
+        <path
+          d="M53.92,34.62A8,8,0,1,0,42.08,45.38L81.32,88.55l-.06.12A65,65,0,0,0,72,88a64,64,0,0,0,0,128h88a87.34,87.34,0,0,0,31.8-5.93l10.28,11.31a8,8,0,1,0,11.84-10.76ZM160,200H72a48,48,0,0,1,0-96c1.1,0,2.2,0,3.3.12A88.4,88.4,0,0,0,72,128a8,8,0,0,0,16,0,72.25,72.25,0,0,1,5.06-26.54l87,95.7A71.66,71.66,0,0,1,160,200Zm88-72a87.89,87.89,0,0,1-22.35,58.61A8,8,0,0,1,213.71,176,72,72,0,0,0,117.37,70a8,8,0,0,1-9.48-12.89A88,88,0,0,1,248,128Z"
+        />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 256 256">
+        <path
+          d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"
+        />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 256 256">
+        <path
+          d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"
+        />
+      </symbol>
+      <symbol id="i-t-shirt" viewBox="0 0 256 256">
+        <path
+          d="M247.59,61.22,195.83,33A8,8,0,0,0,192,32H160a8,8,0,0,0-8,8,24,24,0,0,1-48,0,8,8,0,0,0-8-8H64a8,8,0,0,0-3.84,1L8.41,61.22A15.76,15.76,0,0,0,1.82,82.48l19.27,36.81A16.37,16.37,0,0,0,35.67,128H56v80a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V128h20.34a16.37,16.37,0,0,0,14.58-8.71l19.27-36.81A15.76,15.76,0,0,0,247.59,61.22ZM35.67,112a.62.62,0,0,1-.41-.13L16.09,75.26,56,53.48V112ZM184,208H72V48h16.8a40,40,0,0,0,78.38,0H184Zm36.75-96.14a.55.55,0,0,1-.41.14H200V53.48l39.92,21.78Z"
+        />
+      </symbol>
+      <symbol id="i-puzzle-piece" viewBox="0 0 256 256">
+        <path
+          d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"
+        />
+      </symbol>
+      <symbol id="i-camera" viewBox="0 0 256 256">
+        <path
+          d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM128,88a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,88Zm0,72a28,28,0,1,1,28-28A28,28,0,0,1,128,160Z"
+        />
+      </symbol>
+      <symbol id="i-magnifying-glass" viewBox="0 0 256 256">
+        <path
+          d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+        />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 256 256">
+        <path
+          d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"
+        />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 256 256">
+        <path
+          d="M216,48H176V40a24,24,0,0,0-24-24H104A24,24,0,0,0,80,40v8H40a8,8,0,0,0,0,16h8V208a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V64h8a8,8,0,0,0,0-16ZM96,40a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96Zm96,168H64V64H192ZM112,104v64a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm48,0v64a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Z"
+        />
+      </symbol>
+      <symbol id="i-eraser" viewBox="0 0 256 256">
+        <path
+          d="M225,80.4,183.6,39a24,24,0,0,0-33.94,0L31,157.66a24,24,0,0,0,0,33.94l30.06,30.06A8,8,0,0,0,66.74,224H216a8,8,0,0,0,0-16h-84.7L225,114.34A24,24,0,0,0,225,80.4ZM108.68,208H70.05L42.33,180.28a8,8,0,0,1,0-11.31L96,115.31,148.69,168Zm105-105L160,156.69,107.31,104,161,50.34a8,8,0,0,1,11.32,0l41.38,41.38a8,8,0,0,1,0,11.31Z"
+        />
+      </symbol>
+      <symbol id="i-paint-brush" viewBox="0 0 256 256">
+        <path
+          d="M232,32a8,8,0,0,0-8-8c-44.08,0-89.31,49.71-114.43,82.63A60,60,0,0,0,32,164c0,30.88-19.54,44.73-20.47,45.37A8,8,0,0,0,16,224H92a60,60,0,0,0,57.37-77.57C182.3,121.31,232,76.08,232,32ZM92,208H34.63C41.38,198.41,48,183.92,48,164a44,44,0,1,1,44,44Zm32.42-94.45q5.14-6.66,10.09-12.55A76.23,76.23,0,0,1,155,121.49q-5.9,4.94-12.55,10.09A60.54,60.54,0,0,0,124.42,113.55Zm42.7-2.68a92.57,92.57,0,0,0-22-22c31.78-34.53,55.75-45,69.9-47.91C212.17,55.12,201.65,79.09,167.12,110.87Z"
+        />
+      </symbol>
+      <symbol id="i-arrow-counter-clockwise" viewBox="0 0 256 256">
+        <path
+          d="M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z"
+        />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 256 256">
+        <path
+          d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"
+        />
+      </symbol>
+      <symbol id="i-caret-right" viewBox="0 0 256 256">
+        <path
+          d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"
+        />
+      </symbol>
+      <symbol id="i-caret-left" viewBox="0 0 256 256">
+        <path
+          d="M165.66,202.34a8,8,0,0,1-11.32,11.32l-80-80a8,8,0,0,1,0-11.32l80-80a8,8,0,0,1,11.32,11.32L91.31,128Z"
+        />
+      </symbol>
+      <symbol id="i-bookmark-simple" viewBox="0 0 256 256">
+        <path
+          d="M184,32H72A16,16,0,0,0,56,48V224a8,8,0,0,0,12.24,6.78L128,193.43l59.77,37.35A8,8,0,0,0,200,224V48A16,16,0,0,0,184,32Zm0,177.57-51.77-32.35a8,8,0,0,0-8.48,0L72,209.57V48H184Z"
+        />
+      </symbol>
+    </svg>
+    <header id="top">
+      <a class="ico" id="back" href="#me" aria-label="Back" hidden
+        ><svg aria-hidden="true"><use href="#i-caret-left" /></svg
+      ></a>
+      <h1 id="ttl"></h1>
+      <button class="ico" id="find" aria-label="Search" aria-expanded="false">
+        <svg aria-hidden="true"><use href="#i-magnifying-glass" /></svg>
+      </button>
+      <a class="ico" id="mine" href="#me" aria-label="Me"
+        ><svg aria-hidden="true"><use href="#i-user" /></svg
+      ></a>
+      <nav id="nav" aria-label="Sections">
+        <a href="#closet"
+          ><svg aria-hidden="true"><use href="#i-t-shirt" /></svg>Closet</a
+        >
+        <button class="add" type="button">
+          <svg aria-hidden="true"><use href="#i-camera" /></svg>Add
+        </button>
+        <a href="#outfits"
+          ><svg aria-hidden="true"><use href="#i-sun" /></svg>Today</a
+        >
+        <a href="#me" class="wide">Me</a>
+      </nav>
+      <input type="file" id="files" accept="image/*" multiple hidden />
+    </header>
+    <div id="work" role="status" hidden></div>
+    <main>
+      <section id="v-closet">
+        <div id="closet-tools">
+          <label class="search"
+            ><svg aria-hidden="true"><use href="#i-magnifying-glass" /></svg
+            ><input
+              id="q"
+              type="search"
+              dir="auto"
+              placeholder="Search by color or type"
+              aria-label="Search the closet"
+              enterkeyhint="search"
+          /></label>
+          <div class="chips scroll" id="cats"></div>
+        </div>
+        <div id="sample-note" hidden>
+          <p>Sample pieces</p>
+          <button class="txt" id="drop-samples">Remove</button>
+        </div>
+        <div id="wall"></div>
+      </section>
+
+      <section id="v-outfits" hidden>
+        <form class="form" id="f-look">
+          <h2>Where are you going today?</h2>
+          <div class="opts" id="ev-q"></div>
+          <input
+            id="ev"
+            dir="auto"
+            placeholder="Or type it yourself"
+            aria-label="Where are you going?"
+            autocomplete="off"
+          />
+          <span class="lab" id="ev-wl">Weather</span>
+          <div class="seg" id="ev-w" role="radiogroup" aria-labelledby="ev-wl"></div>
+          <button class="pri" id="go-look">Pick an outfit</button>
+        </form>
+        <div id="look"></div>
+      </section>
+
+      <section id="v-me" hidden></section>
+      <section id="v-saved" hidden><div id="saved"></div></section>
+
+      <section id="v-trip" hidden>
+        <div id="trip"></div>
+        <form class="form" id="f-trip">
+          <h2>New trip</h2>
+          <label for="t-dest">Where to?</label
+          ><input id="t-dest" dir="auto" autocomplete="off" placeholder="For example, Dahab" />
+          <div class="two">
+            <div><label for="t-from">From</label><input id="t-from" type="date" /></div>
+            <div><label for="t-to">To</label><input id="t-to" type="date" /></div>
+          </div>
+          <span class="lab" id="t-wl">Weather there</span>
+          <div class="seg" id="t-w" role="radiogroup" aria-labelledby="t-wl"></div>
+          <label for="t-plan">What will you do there?</label
+          ><textarea
+            id="t-plan"
+            dir="auto"
+            rows="2"
+            placeholder="Optional: beach in the morning, dinner out"
+          ></textarea>
+          <button class="pri" id="go-trip">Pack the bag</button>
+          <button type="button" class="txt" id="trip-back" hidden>Back to the bag</button>
+        </form>
+        <div id="trips"></div>
+      </section>
+
+      <section id="v-gaps" hidden></section>
+      <section id="v-sizes" hidden></section>
+    </main>
+    <dialog id="cam" aria-label="Photograph the piece"></dialog>
+    <dialog id="dlg" tabindex="-1" autofocus></dialog>
+    <dialog id="ed" aria-label="Fix the cutout"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

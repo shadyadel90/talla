@@ -1,0 +1,5 @@
+app/lib/
+app/samples.json
+package-lock.json
+test-results/
+*.md

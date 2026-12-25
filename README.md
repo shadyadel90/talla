@@ -10,7 +10,7 @@
 
 *Real screens from the code in this repository. Every piece of clothing is drawn.*
 
-[Watch it in 24 seconds](docs/showcase/tour.mp4), from a photo to an outfit. No sound, and the camera's waits are cut short.
+[Watch it in 25 seconds](docs/showcase/tour.mp4), from a photo to an outfit. No sound, and the camera's waits are cut short.
 
 ## The problem
 

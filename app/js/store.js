@@ -35,6 +35,7 @@ function change(shelf, work) {
     t.onerror = t.onabort = () => no(asError(t.error));
     try {
       work(t.objectStore(shelf));
+      t.commit(); // handed over now, so it is written even if the page is closed in the next moment
     } catch (e) {
       no(asError(e));
     }

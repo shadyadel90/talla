@@ -3,7 +3,14 @@ import { expect, test } from '@playwright/test';
 import { fill, lens, still } from './kit.js';
 
 // The short film in the README, made with `npm run film`. Drawn clothes only, and the checks are the real ones.
-test.use({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true });
+// frames come at the screen's own size, so the screen itself is a double one
+test.use({
+  launchOptions: { args: ['--disable-gpu', '--force-device-scale-factor=2'] },
+  viewport: { width: 390, height: 844 },
+  deviceScaleFactor: 2,
+  hasTouch: true,
+  isMobile: true,
+});
 
 test('from a photo to an outfit', async ({ page }) => {
   test.setTimeout(180000);

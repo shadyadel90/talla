@@ -46,10 +46,11 @@ const wipe = () => {
   const b = H(
     'button',
     {
-      class: 'txt bad',
+      class: 'txt',
       onclick: async () => {
         if (!b.dataset.sure) {
           b.dataset.sure = 1;
+          b.classList.add('bad');
           b.textContent = 'Press again to delete it all';
           return;
         }
@@ -85,6 +86,6 @@ export function drawMe() {
         !L.length ? 'After you add your clothes' : g === 0 ? 'Nothing' : g === 1 ? '1 thing' : g + ' things',
       ),
     ),
-    S.items.length ? H('div', { class: 'quiet3' }, wipe()) : '',
+    S.items.length ? H('div', { class: 'foot' }, wipe()) : '',
   );
 }

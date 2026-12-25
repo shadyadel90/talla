@@ -197,8 +197,7 @@ tests/browser       The pages, the camera and the film.
 
 ## The look
 
-Quiet colours and lots of room, so the clothes do the talking. [Why it is this way](docs/decisions.md).
-<!-- design link: goes here -->
+Quiet colours and lots of room, so the clothes do the talking. [Open the designs in Figma](https://www.figma.com/design/i3RFX3El1bfqC0KGsasA02) (page 3), or read [why it is this way](docs/decisions.md).
 
 ## Who made it
 

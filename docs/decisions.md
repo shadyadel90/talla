@@ -1,6 +1,6 @@
 # Decisions
 
-Each one says what was chosen, why, and what it costs.
+Each one says what was chosen, why, and what it costs. The designs are [in Figma](https://www.figma.com/design/i3RFX3El1bfqC0KGsasA02), open to anyone to look at: colours and sizes on page 1, Talla on page 3.
 
 ## 1. No server
 
